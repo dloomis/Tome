@@ -6,6 +6,17 @@
     <description>Most recent updates to Tome</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.3</title>
+      <pubDate>Mon, 23 Nov 2026 12:44:47 +0000</pubDate>
+      <sparkle:version>1.9.3</sparkle:version>
+      <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/dloomis/Tome/releases/download/v1.9.3/Tome.dmg"
+                 sparkle:edSignature="QTVvwmLzzPZshNEazxJ+a+BDprNMS2q5m2i3LGH59qBn9fxTiQ9DPbN2s4NlJwWhQ3F2wbHbdvyPmzRyuqXJDQ=="
+                 length="15046488"
+                 type="application/octet-stream" />
+    </item>
+      <item>
       <title>Version 1.9.2</title>
       <pubDate>Wed, 04 Nov 2026 01:16:02 +0000</pubDate>
       <sparkle:version>1.9.2</sparkle:version>
@@ -102,17 +113,6 @@
       <enclosure url="https://github.com/dloomis/Tome/releases/download/v1.5.1/Tome.dmg"
                  sparkle:edSignature="ja5ai1f+PcxeqQYvBc/OC8HkasLB6RtWzUeGJ/+6ljhFZj4YId5SlkEknovKyB0OHVP/kKBu1z8HkZZOeJtsDA=="
                  length="7431588"
-                 type="application/octet-stream" />
-    </item>
-      <item>
-      <title>Version 1.5.0</title>
-      <pubDate>Fri, 10 Jul 2026 12:25:48 +0000</pubDate>
-      <sparkle:version>1.5.0</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/dloomis/Tome/releases/download/v1.5.0/Tome.dmg"
-                 sparkle:edSignature="Xr79fJnX8ndOU+c0qD8va+24JPVEo9bMl5as2ipoJn6Wq1qqWnWRYOBhiTZ7XkxGKXYyVieUXo3bLHv0Np68BA=="
-                 length="7393714"
                  type="application/octet-stream" />
     </item>
   </channel>
