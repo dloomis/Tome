@@ -325,6 +325,11 @@ struct ContentView: View {
             // off the MainActor.
             services.isRecording = running
             apiServer.updateIsRecording(running)
+            // Stock Dock badge (the red unread-count oval). A single space is
+            // the label for a plain dot with no number; nil clears it. macOS
+            // hides it when Tome's notifications are off (Allow notifications
+            // or Badge application icon in System Settings).
+            NSApp.dockTile.badgeLabel = running ? " " : nil
             // Session ended through another path (capture error, API stop,
             // notification stop) — withdraw a pending stop confirmation.
             if !running { stopConfirmation.recordingDidEnd() }

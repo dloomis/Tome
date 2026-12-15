@@ -114,7 +114,10 @@ final class NotificationPresenter: NSObject, UNUserNotificationCenterDelegate {
         guard !authRequested else { return }
         authRequested = true
         let center = UNUserNotificationCenter.current()
-        let granted = (try? await center.requestAuthorization(options: [.alert, .sound])) ?? false
+        // `.badge` gates the Dock icon's recording dot (NSDockTile.badgeLabel):
+        // macOS hides app badges when the app's "Badge application icon"
+        // notification setting is off.
+        let granted = (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
         authorized = granted
     }
 
